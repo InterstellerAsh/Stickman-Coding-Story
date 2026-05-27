@@ -1,0 +1,26 @@
+# System files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Temporary files and logs
+*.log
+tmp/
+temp/
+
+# Redundant Zip files
+*.zip
+
+# Local brain / agent files
+.gemini/
+brain/
