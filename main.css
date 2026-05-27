@@ -229,6 +229,7 @@ body {
   line-height: 46px;
   border: 1px solid yellow;
   color: yellow;
+  background-color: black; /* Ensures perfect contrast on flashing screens */
   font-size: 35px;
   border-radius: 5%;
   position: absolute;
@@ -245,6 +246,7 @@ body {
   text-align: center;
   padding: 30px 40px;
   border: 1px solid rgb(9, 255, 0);
+  background-color: black; /* Ensures perfect contrast on flashing screens */
   font-size: 50px;
   position: absolute;
   left: 250px;
