@@ -32,17 +32,18 @@ graph TD
     E --> F["❌ Syntax Errors<br>Stickman gets frustrated with bugs"]
     F --> G["🤖 ChatGPT Advice<br>Programmer suggests Copy-Paste & ChatGPT"]
     G --> H["🎉 Compilation Success!<br>0 Errors, 0 Warnings!"]
-    style A fill:#ff9999,stroke:#ff3333,stroke-width:2px
-    style B fill:#ffcccc,stroke:#ff0000,stroke-width:2px
-    style C fill:#99ccff,stroke:#0066cc,stroke-width:2px
-    style D fill:#ccffcc,stroke:#00cc00,stroke-width:2px
-    style E fill:#ffffcc,stroke:#cccc00,stroke-width:2px
-    style F fill:#ffb3b3,stroke:#ff3333,stroke-width:2px
-    style G fill:#e6ccff,stroke:#7f00ff,stroke-width:2px
-    style H fill:#ccffcc,stroke:#009900,stroke-width:2px
+    style A fill:#1e1e2e,stroke:#ff5555,stroke-width:2px,color:#ff8888
+    style B fill:#1e1e2e,stroke:#ff3333,stroke-width:2px,color:#ff5555
+    style C fill:#1e1e2e,stroke:#55aaff,stroke-width:2px,color:#88ccff
+    style D fill:#1e1e2e,stroke:#55ff55,stroke-width:2px,color:#88ff88
+    style E fill:#1e1e2e,stroke:#ffff55,stroke-width:2px,color:#ffff88
+    style F fill:#1e1e2e,stroke:#ff5555,stroke-width:2px,color:#ff7777
+    style G fill:#1e1e2e,stroke:#bb66ff,stroke-width:2px,color:#dcb3ff
+    style H fill:#1e1e2e,stroke:#00ff00,stroke-width:2px,color:#a6e3a1
 ```
 
 ### 🎬 Scene Breakdown
+
 1. **The Romantic Gesture (0:00 - 0:33):** The Stickman walks up and presents a lovely rose to the Stickwoman, confessing his feelings.
 2. **The Reject (0:33 - 0:48):** She walks away, leaving him heartbroken and dropping the rose.
 3. **The Storm (0:48 - 1:35):** The background turns into a dark, stormy night with flashing lightning effects as he walks in deep despair.
@@ -67,12 +68,12 @@ graph TD
 
 ## 🛠️ Technology Stack
 
-| Technology | Purpose | Description |
-| :--- | :--- | :--- |
-| **HTML5** | Structure | Semantic layout representing characters, roads, dialogue bubbles, and action buttons. |
-| **CSS3** | Styling & Animations | Core design system, character keyframe positioning, neon text effects, and thunder animation. |
-| **Vanilla JS** | Coordination & Timing | DOM manipulation, audio synchronization, and state management via sequence timers. |
-| **Audio API** | Sound Design | Local sound tracking that launches concurrently with the canvas timeline. |
+| Technology           | Purpose               | Description                                                                                   |
+| :------------------- | :-------------------- | :-------------------------------------------------------------------------------------------- |
+| **HTML5**      | Structure             | Semantic layout representing characters, roads, dialogue bubbles, and action buttons.         |
+| **CSS3**       | Styling & Animations  | Core design system, character keyframe positioning, neon text effects, and thunder animation. |
+| **Vanilla JS** | Coordination & Timing | DOM manipulation, audio synchronization, and state management via sequence timers.            |
+| **Audio API**  | Sound Design          | Local sound tracking that launches concurrently with the canvas timeline.                     |
 
 ---
 
@@ -95,10 +96,11 @@ Animation/
 
 ## 🚀 Live Demo on GitHub Pages
 
-You can host this project as a live website in **under 10 seconds** for free! 
+You can host this project as a live website in **under 10 seconds** for free!
 
 > [!TIP]
 > **Once you upload the files to your GitHub account:**
+>
 > 1. Go to your repository settings page on GitHub.
 > 2. On the left sidebar, click **Pages**.
 > 3. Under **Build and deployment**, set the branch to `main` and folder to `/ (root)`.
